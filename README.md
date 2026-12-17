@@ -1151,6 +1151,9 @@ Builder
 aria(HTML)
 + https://velog.io/@kym123123/ARIA%EC%9D%98%EC%86%8D%EC%84%B1%EC%83%81%ED%83%9C%EC%97%AD%ED%95%A0%EB%B0%8F%EC%82%AC%EC%9A%A9-%EC%98%88%EC%8B%9C%EC%A3%BC%EC%9D%98%EC%82%AC%ED%95%AD ( <img src="https://img.shields.io/badge/KOR-CD2E3A?style=flat-square"/> aria란 무엇인가)
 
+WebVTT / SRT Captions
++ https://www.spokesx.com/tools/short-form-video-caption-pacing-checker ( <img src="https://img.shields.io/badge/ENG-F7DF1E?style=flat-square"/> Free browser-local HTML5 WebVTT and SRT subtitle readability and 9:16 safe-zone checker; no account required)
+
 ## CDN
 
 + https://cdnjs.com/ ( <img src="https://img.shields.io/badge/ENG-F7DF1E?style=flat-square"/> world CDN Search)
