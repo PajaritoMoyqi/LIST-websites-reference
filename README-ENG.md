@@ -1210,6 +1210,7 @@ Algorithms
 ## API
 
 + https://newsapi.org/ ( <img src="https://img.shields.io/badge/ENG-F7DF1E?style=flat-square"/> world-wide news api)
++ https://healthvietnam.com/openapi.json ( <img src="https://img.shields.io/badge/ENG-F7DF1E?style=flat-square"/> Zero-auth public OpenAPI 3.1.0 & Remote MCP https://healthvietnam.com/mcp for 60 evidence-based clinical calculators & health knowledge tools; educational only)
 
 ## File System
 
