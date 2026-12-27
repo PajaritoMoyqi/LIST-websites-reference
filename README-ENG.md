@@ -127,6 +127,7 @@ Markdown
 + https://heropy.blog/2017/09/30/markdown/   ( <img src="https://img.shields.io/badge/KOR-CD2E3A?style=flat-square"/> Summary of Markdown)
 + https://canaryrelease.tistory.com/8 ( <img src="https://img.shields.io/badge/KOR-CD2E3A?style=flat-square"/> Markup vs Markdown)
 + https://mangkyu.tistory.com/80 ( <img src="https://img.shields.io/badge/KOR-CD2E3A?style=flat-square"/> Add Markdown to Windows)
++ https://kunavo.com/tools/chatgpt-export-to-markdown ( <img src="https://img.shields.io/badge/ENG-F7DF1E?style=flat-square"/> Free browser-local conversion of ChatGPT conversation JSON to Markdown with conversation and branch selection; no account required)
 
 Image
 + https://feel5ny.github.io/2018/08/06/JS_13/ ( <img src="https://img.shields.io/badge/KOR-CD2E3A?style=flat-square"/> Image orientation (feat. exif metadata - Orientation))
